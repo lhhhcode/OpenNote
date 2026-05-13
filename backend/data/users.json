@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "username": "testuser",
+      "password_hash": "$2b$12$Xx4VdPQ6xMqBUSTJv2cRl.JE5bGuhrdp7fuIQxuoPfDTCGE8h791y",
+      "created_at": "2026-05-08T15:53:55.966622"
+    },
+    {
+      "username": "lan",
+      "password_hash": "$2b$12$4pHkC2hBRPx3uQQkB.fw5.QT2Go62ZeGFzv3ntMr0nJIGJUIGdoxi",
+      "created_at": "2026-05-08T15:55:06.000805"
+    }
+  ]
+}
